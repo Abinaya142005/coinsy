@@ -1,0 +1,89 @@
+/* ===== GLOBAL RESET ===== */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #020617, #020617);
+  color: white;
+}
+
+/* ===== GLASS CARD ===== */
+.glass {
+  background: rgba(56, 189, 248, 0.08); /* blue tint */
+  backdrop-filter: blur(16px);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.7);
+  border: 1px solid rgba(56,189,248,0.15);
+}
+
+/* ===== HEADINGS ===== */
+h1, h2, h3 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+/* ===== TEXT ===== */
+p {
+  color: #e0f2fe; /* light blue text */
+}
+
+/* ===== INPUTS ===== */
+.input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: none;
+  background: rgba(56,189,248,0.12);
+  color: white;
+  outline: none;
+}
+
+.input::placeholder {
+  color: #bae6fd;
+}
+
+/* ===== SELECT ===== */
+select.input {
+  background: rgba(56,189,248,0.12);
+  color: white;
+}
+
+select option {
+  background: #020617;
+  color: white;
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  width: 100%;
+  background: linear-gradient(135deg, #38bdf8, #6366f1);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn:hover {
+  opacity: 0.95;
+  transform: translateY(-1px);
+}
+
+/* ===== TABLE ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  color: #bae6fd;
+  font-weight: 500;
+  padding-bottom: 8px;
+}
+
+td {
+  color: white;
+  padding: 8px 0;
+}
